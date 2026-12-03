@@ -4,6 +4,7 @@ interface AssetsBinding {
 
 export interface Env {
   ASSETS: AssetsBinding
+  DB: unknown
 }
 
 const handleApi = (request: Request, url: URL): Response => {

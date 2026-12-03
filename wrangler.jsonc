@@ -7,11 +7,16 @@
     "directory": "./dist",
     "binding": "ASSETS",
     "run_worker_first": ["/api/*"]
-  }
-  // 后续扩展可在此取消注释并配置对应绑定：
-  // "d1_databases": [
-  //   { "binding": "DB", "database_name": "chat-demo", "database_id": "<your-database-id>" }
-  // ],
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "chat-demo",
+      "database_id": "17646d00-8da8-434c-b55c-06a01de211bc",
+      "migrations_dir": "migrations"
+    }
+  ]
+  // 后续如需对象存储可取消注释：
   // "r2_buckets": [
   //   { "binding": "FILES", "bucket_name": "chat-demo-files" }
   // ]
