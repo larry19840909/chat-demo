@@ -11,7 +11,7 @@
   "d1_databases": [
     {
       "binding": "DB",
-      "database_name": "chat-demo",
+      "database_name": "chat-demo-db",
       "database_id": "17646d00-8da8-434c-b55c-06a01de211bc",
       "migrations_dir": "migrations"
     }
